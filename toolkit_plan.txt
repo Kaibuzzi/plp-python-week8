@@ -1,0 +1,67 @@
+# PERSONAL MINI-TOOLKIT
+# Week 8 Final Python Project
+
+## 1. TOOLS AND THEIR PURPOSE
+
+Tool 1: Simple Calculator
+This tool allows users to perform addition, subtraction, multiplication, and division.
+
+Tool 2: Number Guessing Game
+This tool allows users to guess a randomly selected secret number until they get the correct answer.
+
+Tool 3: To-Do List
+This tool allows users to add, view, and remove tasks using a Python list.
+
+Tool 4: Name Formatter
+This tool allows users to enter their names and displays them in properly formatted title case.
+
+## 2. EXACT MENU TEXT
+
+====================================
+       PERSONAL MINI-TOOLKIT
+====================================
+
+1. Simple Calculator
+2. Number Guessing Game
+3. To-Do List
+4. Name Formatter
+5. Quit
+
+Enter your choice:
+
+## 3. PYTHON CONCEPTS USED
+
+Simple Calculator:
+- Variables
+- User input
+- Conditionals (if, elif, else)
+- F-strings
+
+Number Guessing Game:
+- Variables
+- While loop
+- Conditionals
+- Random numbers
+- F-strings
+
+To-Do List:
+- Lists
+- While loop
+- Adding and removing list items
+- Conditionals
+- F-strings
+
+Name Formatter:
+- User input
+- String methods
+- Variables
+- F-strings
+
+## 4. PROGRAM FEATURES
+
+- The program displays a welcome message.
+- The menu repeats until the user chooses Quit.
+- Invalid menu choices are handled politely.
+- Each tool performs its intended task.
+- Comments explain what each tool does.
+- The program displays a friendly goodbye message.
